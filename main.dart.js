@@ -87136,7 +87136,7 @@ A.akl.prototype={
 $0(){this.a.os("https://github.com/ShashwatHirapure")},
 $S:0}
 A.akm.prototype={
-$0(){this.a.os("https://www.linkedin.com/in/shashwat-hirapure-18042000/")},
+$0(){this.a.os("https://in.linkedin.com/in/shashwat-hirapure-18042000")},
 $S:0}
 A.akj.prototype={
 $0(){var s=0,r=A.L(t.H),q,p=this,o
