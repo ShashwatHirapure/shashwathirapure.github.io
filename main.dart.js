@@ -86371,7 +86371,7 @@ a3=A.bl(a7,30,20,15)
 a4=A.c([B.l,A.aW(4279369733),A.aW(4280942602),A.aW(4283236370)],t.t_)
 a5=A.c([0,0.45,0.75,1],t.n)
 a6=A.rx(A.aW(4287299616),1)
-return A.Nv(l,B.j,A.dB(l,A.avq(A.d8(A.c([a,A.cB(A.aht(A.dB(l,new A.c5(B.Eu,A.d8(A.c([A.ayB(a7,"assets/images/graduationCap.png","Educational Qualifications"),A.CR(a7,"Master of Computer Application (MCA)","G.H. Raisoni University, Amravati\n2023"),A.CR(a7,"Bachelor of Vocation (B.Voc) - Software Development","Rashtrasant Tukadoji Maharaj Nagpur University\n2020"),A.ayB(a7,"assets/images/workExp.png","Work Experience"),A.CR(a7,"Kirti Enterprises, Tirora","Shop Manager\nSept 2024 - Present"),A.CR(a7,"Secure India Pest Control Pvt. Ltd., Bangalore","Full Stack App Developer\nApr 2024 - Sept 2024"),A.CR(a7,"Richlabz IT Solutions Pvt. Ltd., Hyderabad","Android App Developer\nDec 2023 - Mar 2024"),A.CR(a7,"Bazigar Tech Pvt. Ltd., Kanpur","Android App Developer\nJan 2020 - Sept 2022"),B.P2],r),B.K,B.B,B.L),l),B.t,l,l,new A.c1(l,l,a6,new A.cq(new A.ar(a2,a2),new A.ar(a3,a3),B.v,B.v),l,new A.kM(B.iu,B.lE,B.c2,a4,a5,l),B.a6),l,l,l,l,l,l,l),new A.h(0,0)),l,l)],r),B.K,B.B,B.L),l),B.t,l,l,B.Av,l,l,l,l,l,l,l))}}
+return A.Nv(l,B.j,A.dB(l,A.avq(A.d8(A.c([a,A.cB(A.aht(A.dB(l,new A.c5(B.Eu,A.d8(A.c([A.ayB(a7,"assets/images/graduationCap.png","Educational Qualifications"),A.CR(a7,"Master of Computer Application (MCA)","G.H. Raisoni University, Amravati\n2023"),A.CR(a7,"Bachelor of Vocation (B.Voc) - Software Development","Rashtrasant Tukadoji Maharaj Nagpur University\n2020"),A.ayB(a7,"assets/images/workExp.png","Work Experience"),A.CR(a7,"Daylight Software Studio, Tirora","Application Developer\nSept 2024 - Present"),A.CR(a7,"Secure India Pest Control Pvt. Ltd., Bangalore","Full Stack App Developer\nApr 2024 - Sept 2024"),A.CR(a7,"Richlabz IT Solutions Pvt. Ltd., Hyderabad","Android App Developer\nDec 2023 - Mar 2024"),A.CR(a7,"Bazigar Tech Pvt. Ltd., Kanpur","Android App Developer\nJan 2020 - Sept 2022"),B.P2],r),B.K,B.B,B.L),l),B.t,l,l,new A.c1(l,l,a6,new A.cq(new A.ar(a2,a2),new A.ar(a3,a3),B.v,B.v),l,new A.kM(B.iu,B.lE,B.c2,a4,a5,l),B.a6),l,l,l,l,l,l,l),new A.h(0,0)),l,l)],r),B.K,B.B,B.L),l),B.t,l,l,B.Av,l,l,l,l,l,l,l))}}
 A.Kv.prototype={
 N(a){var s,r,q=null,p=A.bl(a,25,20,15),o=A.bl(a,10,8,6)
 o=A.dB(q,B.Uu,B.t,q,q,new A.c1(B.j,q,A.rx(B.l,2),A.cN(A.bl(a,40,30,20)),q,q,B.a6),q,q,q,new A.at(p,o,p,o),q,q,q)
@@ -86404,7 +86404,7 @@ l=o.e
 k=o.f
 j=o.r
 s=6
-return A.N(A.atA("service_7b5cy19","template_ku19ama",A.al(["name",m.a.a,"email",l.a.a,"subject",k.a.a,"message",j.a.a],t.N,t.z),new A.aar("D8nK_bNZYaFQuQ_6o","LsF2C4CltXqnIkEDjcD6d")),$async$vE)
+return A.N(A.atA("","",A.al(["name",m.a.a,"email",l.a.a,"subject",k.a.a,"message",j.a.a],t.N,t.z),new A.aar("","")),$async$vE)
 case 6:o.c.ap(t.Pu).f.BP(B.Pf)
 m.lC(B.hU)
 l.lC(B.hU)
